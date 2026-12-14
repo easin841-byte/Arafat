@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>JXE GLORY — Panel</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>ARAFAT GLORY — Panel</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 <style>
@@ -687,6 +687,13 @@ button.dtl-btn.accent{background:rgba(226,192,109,.12)!important;border-color:rg
   .guild-card,.card,.clan-hero,.clan-map-wrap,.glory-chart-card{contain:layout style}
   *{transition-duration:.1s!important}
 }
+/* === SCROLL FIX === */
+html{height:auto!important;overflow-x:clip!important;overflow-y:auto!important;-webkit-overflow-scrolling:touch}
+body{height:auto!important;min-height:100%;overflow-x:clip!important;overflow-y:visible!important;padding-bottom:0!important;touch-action:manipulation!important;overscroll-behavior-y:auto!important}
+.shell{padding-bottom:calc(130px + env(safe-area-inset-bottom))!important}
+.nav{padding-bottom:calc(8px + env(safe-area-inset-bottom))!important}
+.guild-card,.card,.clan-hero,.clan-map-wrap,.glory-chart-card{contain:none!important}
+.modal{max-height:calc(100dvh - 40px)}
 </style>
 </head>
 <body>
