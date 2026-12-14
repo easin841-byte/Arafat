@@ -1,0 +1,5 @@
+accounts.json
+devices.json
+__pycache__/
+*.pyc
+app.py.bak
